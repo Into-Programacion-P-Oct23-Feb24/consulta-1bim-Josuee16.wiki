@@ -12,4 +12,7 @@ Si queremos pedir número por teclado para realizar operaciones se recomienda in
 
 ![image](https://github.com/Into-Programacion-P-Oct23-Feb24/consulta-1bim-Josuee16/assets/147664232/7a8ef45c-66f6-4c5c-9356-bf6a5f4a1577)
 
+# Bibliografía 
+https://byspel.com/como-pedir-datos-por-teclado-en-python/
+
 
